@@ -9,4 +9,4 @@ Building embedded systems and AI-powered tools.
 
 ## Connect
 
-- LinkedIn: add your LinkedIn URL here
+- LinkedIn: https://www.linkedin.com/in/amrutha-p-62596b3a1/
